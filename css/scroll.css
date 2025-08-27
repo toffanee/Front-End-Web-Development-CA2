@@ -1,0 +1,9 @@
+#myBtn {
+    bottom: 20px;
+    right: 30px;
+    cursor: pointer;
+}
+
+#myBtn:hover {
+    background-color: #555;
+}
