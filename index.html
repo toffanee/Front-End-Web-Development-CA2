@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- CSS STYLESHEETS -->
+    <link href="css/timeline.css" rel="stylesheet">
+    <link href="css/scroll.css" rel="stylesheet">
+    <title> Celebrating SP70! </title>
+</head>
+<body>
+  <!-- NAV BAR -->
+  <div class="sticky-top">
+    <nav class="navbar navbar-expand-lg" style="background-color: #ffff73">
+      <div class="container-fluid">
+        <!-- SP LOGO IN NAV BAR -->
+        <a class="navbar-brand" href="index.html"> <strong class="text-danger"> SP </strong>
+        </a>
+  
+        <!-- TOGGLE BAR -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+  
+        <!-- LINK FOR THE PAGES  -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav"> 
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"> <strong> Home </strong> </a>
+            </li>
+  
+            <li class="nav-item">
+              <a class="nav-link" href="achieve.html"> <strong> SP's Achievements </strong></a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link" href="form.html"> <strong> Form </strong> </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- PROGRESS BAR --> <!-- SOURCE: https://www.w3schools.com/howto/howto_js_scroll_indicator.asp -->
+    <div class="position-fixed z-3 w-100" style="height: 8px;">
+      <div class="bg-danger progress-bar" id="myBar" style="height: 8px;"></div>
+    </div>
+  </div>
+
+  <!-- CLICKING BUTTON TO THE TOP --> <!-- SOURCE: https://www.w3schools.com/howto/howto_js_scroll_to_top.asp -->
+  <button onclick="topFunction()" id="myBtn" class="z-3 position-fixed fs-5"> &#8593; </button>
+  
+  <main>
+    <!-- HERO PICTURE -->
+    <div class="mb-4">
+      <img src="pictures/sp_cover.jpg" class="img-fluid" alt="">
+    </div>
+
+    <!-- CELEBRATING SP70! -->
+    <div class="container">
+      <h3> Celebrating SP70! </h3>
+      <p class="lead"> As Singapore Polytechnic (SP) celebrates its 70th anniversary, it marks a momentous milestone in its illustrious history of shaping the nation’s future through education. Since its inception in 1954, SP has been at the forefront of polytechnic education in Singapore, transforming the lives of countless students with its dedication to excellence, innovation, and industry relevance. </p> 
+      <p> Over seven decades, SP has grown and evolved, continually adapting to the changing demands of the global economy while maintaining its core values of integrity, professionalism, and a student-centric approach. This anniversary is a testament to SP's unwavering commitment to nurturing talents and leaders who drive progress in various sectors. </p> 
+      <p> As we celebrate this significant achievement, we honour the contributions of the entire SP community – students, alumni, faculty, and industry partners – whose collective efforts have solidified SP's reputation as a premier institution of higher learning. Here's to 70 years of educational excellence and to many more years of inspiring future generations! </p>
+    </div>
+
+    <!-- CARDS ABOUT SP70 -->
+    <div class="container mb-3">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-6 col-lg-4 p-2">
+          <div class="card h-100">
+            <img src="pictures/music_festival.jpg" class="card-img-top" alt="">
+            <div class="card-body">
+              <p class="card-text"><small><em> SP70 Music Festival! </em></small></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 p-2">
+          <div class="card h-100">
+            <img src="pictures/open_house.jpg" class="card-img-top" alt=""> <!-- SOURCE: sp's facebook -->
+            <div class="card-body">
+              <p class="card-text"><small><em> SP Open House </em></small></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 p-2">
+          <div class="card h-100">
+            <img src="pictures/gala.jpg" class="card-img-top" alt=""> <!-- SOURCE: sp's facebook -->
+            <div class="card-body">
+              <p class="card-text"><small><em> SP Gala Dinner </em></small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COUNTDOWN TIMER -->
+    <div class="d-flex justify-content-center align-items-center m-4">
+      <div class="d-inline-flex p-3 justify-content-center align-items-center flex-column text-center">
+        <h1 class="p-3"> Countdown to SP's 70th anniversary! 🥳 </h1>
+        <div class="m-2" id="dateNow">
+          21/7/2024 2:45:12
+        </div>
+        <div class="d-flex flex-row p-2">
+          <div class="h4 p-3"> <span id="days"> 53 </span> Days </div>
+          <div class="h4 p-3"> <span id="hrs"> 9 </span> Hours </div>
+          <div class="h4 p-3"> <span id="mins"> 14 </span> Minutes </div>
+          <div class="h4 p-3"> <span id="secs"> 48 </span> Seconds </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT SP -->
+    <article class="container mb-5">
+      <div class="row">
+        <div class="col-md-6">
+          <h3> About SP </h3>
+          <p> Singapore Polytechnic (SP), established in 1954, is Singapore's first and oldest polytechnic, offering a diverse range of diploma courses across various fields, including engineering, business, digital media, and life sciences. Located in the heart of Dover, SP boasts a vibrant campus with state-of-the-art facilities, fostering a conducive environment for both academic and personal growth. </p> 
+          <p> With a strong emphasis on practical, hands-on learning and industry partnerships, SP prepares its students to be future-ready, equipping them with the skills and knowledge required to excel in a rapidly evolving global landscape. The institution is committed to nurturing holistic development, encouraging creativity, innovation, and a spirit of entrepreneurship among its students. </p>
+        </div>
+        <div class="col-md-6 ">
+          <img src="pictures/study_area.jpg" class="img-fluid" alt="">
+        </div>
+      </div>
+    </article>
+
+    <!-- TABLE -->
+    <div class="container mb-5">
+      <div class="row justify-content-center">
+        <div class="col-md-12">
+          <table class="table table-bordered table-sm m-2">
+            <thead>
+              <tr>
+                <th scope="col"></th>
+                <th scope="col">Academic Schools</th>
+                <th scope="col">Courses</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="table-primary">
+                <th scope="row">&nbsp;1&nbsp;</th>
+                <td>Architecture & the Built Environment</td>
+                <td>
+                  Architecture <span class="badge text-bg-danger">Popular!</span><br>
+                  Civil Engineering<br>
+                  Facilities Management<br>
+                  Integrated Events & Project Management<br>
+                  Interior Design<br>
+                  Landscape Architecture
+                </td>
+              </tr>
+              <tr class="table-secondary">
+                <th scope="row">&nbsp;2&nbsp;</th>
+                <td>Business</td>
+                <td>
+                  Accountancy<br>
+                  Banking & Finance <span class="badge text-bg-danger">Popular!</span><br>
+                  Business Administration <span class="badge text-bg-danger">Popular!</span><br>
+                  Common Business Programme<br>
+                  Human Resource Management with Psychology
+                </td>
+              </tr>
+              <tr class="table-success">
+                <th scope="row">&nbsp;3&nbsp;</th>
+                <td>Chemical & Life Sciences</td>
+                <td>
+                  Applied Chemistry<br>
+                  Biomedical Science <span class="badge text-bg-danger">Popular!</span><br>
+                  Chemical Engineering<br>
+                  Common Science Programme<br>
+                  Food Science & Technology<br>
+                  Optometry<br>
+                  Perfumery & Cosmetic Science
+                </td>
+              </tr>
+              <tr class="table-danger">
+                <th scope="row">&nbsp;4&nbsp;</th>
+                <td>Computing</td>
+                <td>
+                  Applied AI and Analytics <span class="badge text-bg-danger">Popular!</span><br>
+                  Common ICT Programme<br>
+                  Cybersecurity and Digital Forensics <span class="badge text-bg-danger">Popular!</span><br>
+                  Information Technology
+                </td>
+              </tr>
+              <tr class="table-warning">
+                <th scope="row">&nbsp;5&nbsp;</th>
+                <td>Electrical & Electronic Engineering</td>
+                <td>
+                  Aerospace Electronics<br>
+                  Computer Engineering <span class="badge text-bg-danger">Popular!</span><br>
+                  Electrical & Electronic Engineering <span class="badge text-bg-danger">Popular!</span><br>
+                  Engineering with Business <span class="badge text-bg-danger">Popular!</span><br>
+                  Common Engineering Programme
+                </td>
+              </tr>
+              <tr class="table-info">
+                <th scope="row">&nbsp;6&nbsp;</th>
+                <td>Media, Arts & Design</td>
+                <td>
+                  Foundry Programme<br>
+                  Animation & Games<br>
+                  Creative Community Engagement with Psychology<br>
+                  Digital Media & Communications<br>
+                  Story & Content Creation<br>
+                  Experience & Product Design<br>
+                  Sound & Music <span class="badge text-bg-danger">Popular!</span><br>
+                  Visual Communication & Motion Design
+                </td>
+              </tr>
+              <tr class="table-light">
+                <th scope="row">&nbsp;7&nbsp;</th>
+                <td>Mechanical and Aeronautical Engineering</td>
+                <td>
+                  Aeronautical Engineering <span class="badge text-bg-danger">Popular!</span><br>
+                  Mechatronics & Robotics<br>
+                  Mechanical Engineering<br>
+                  Common Engineering Programme
+                </td>
+              </tr>
+              <tr class="table-dark">
+                <th scope="row">&nbsp;8&nbsp;</th>
+                <td>Singapore Maritime Academy</td>
+                <td>
+                  Marine Engineering<br>
+                  Maritime Business <span class="badge text-bg-danger">Popular!</span><br>
+                  Nautical Studies
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- TIMELINE -->
+    <section class="container-fluid p-5 text-center" style="background: linear-gradient(to bottom, #ffff73, white);"> <!-- SOURCE: https://mdbootstrap.com/docs/standard/extended/timeline/ -->
+      <div class="row justify-content-md-center">
+        <h2>Singapore Polytechnic's Timeline</h2>
+      </div>
+      <div class="row justify-content-md-center py-5">
+        <div class="position-relative main-timeline">
+    
+          <!-- CARD ONE -->
+          <div class="timeline position-relative left">
+            <div class="card">
+              <div class="card-body p-4">
+                <h3>1954</h3>
+                <p class="mb-0">Singapore Polytechnic (SP) is established, becoming the first polytechnic in Singapore.</p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- CARD TWO -->
+          <div class="timeline position-relative right">
+            <div class="card">
+              <div class="card-body p-4">
+                <h3>1980</h3>
+                <p class="mb-0">SP relocates to its current campus at Dover Road, providing a larger and more modern facility to accommodate its growing student population.</p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- CARD THREE -->
+          <div class="timeline position-relative left">
+            <div class="card">
+              <div class="card-body p-4">
+                <h3>2010</h3>
+                <p class="mb-0">SP receives the prestigious Singapore Quality Award, recognizing its excellence in education and institutional management.</p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- CARD FOUR -->
+          <div class="timeline position-relative right">
+            <div class="card">
+              <div class="card-body p-4">
+                <h3>2018</h3>
+                <p class="mb-0">SP launches the Smart Campus initiative, integrating advanced technologies to enhance the learning environment and campus operations.</p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- CARD FIVE -->
+          <div class="timeline position-relative left">
+            <div class="card">
+              <div class="card-body p-4">
+                <h3>2024</h3>
+                <p class="mb-0">SP celebrates its 70th anniversary, reaffirming its commitment to innovation, excellence, and preparing students for the future.</p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- CARD SIX -->
+          <div class="timeline position-relative right">
+            <div class="card">
+              <div class="card-body p-4">
+                <h3>2024 and beyond!</h3>
+                <p class="mb-0">SP will continue to evolve, focusing on future-ready skills, sustainability, and global partnerships, ensuring its relevance and impact in an ever-changing world.</p>
+              </div>
+            </div>
+          </div>
+    
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- BUTTON -->
+    <section class="button d-flex justify-content-center align-items-center flex-column text-center">
+      <div class="p-4">
+        <h2> Lets find out how what SP has achieved in the past 70 years!! </h2>
+      </div>
+      <div class="p-4">
+        <a href="achieve.html" class="btn btn-outline-warning btn-lg active" role="button" aria-pressed="true"> Press Me! </a>
+      </div>
+    </section>
+
+    <!-- SLOGAN -->
+    <div class="container d-flex justify-content-center align-items-center text-center user-select-none" style="height: 45vh;">
+      <h1 class="display-1 text-danger"> 
+        IT'S SO POSSIBLE <br> WITH SP
+      </h1>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center p-3 text-light bg-black" style="font-size: 12px;">
+      <strong class="text-danger"> SP </strong> Singapore Polytechnic <br>
+      500 Dover Road Singapore 139651 <br>
+      &#169; FED CA2 project by Seow Yue Jia Tiffanee.
+  </footer>
+
+  <!-- JAVASCRIPT FILES -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/countdown.js" defer></script>
+  <script src="js/scroll.js" defer></script>
+  <script src="js/progressBar.js" defer></script>
+</body>
+</html>
